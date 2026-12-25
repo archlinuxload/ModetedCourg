@@ -1,4 +1,4 @@
-﻿﻿/*
+/*
  * Hacker Disassembler Engine 64
  * Copyright (c) 2008-2009, Vyacheslav Patkov.
  * All rights reserved.
@@ -110,4 +110,3 @@ unsigned int hde64_disasm(const void *code, hde64s *hs);
 #endif
 
 #endif /* _HDE64_H_ */
-
